@@ -1,0 +1,34 @@
+{
+  "hash": "ae4b0554",
+  "configHash": "b1ff5661",
+  "lockfileHash": "98431725",
+  "browserHash": "b317274c",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "c6598048",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "db0fbd40",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "b31c873a",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-KRIY46X4": {
+      "file": "chunk-KRIY46X4.js"
+    },
+    "chunk-WDMUDEB6": {
+      "file": "chunk-WDMUDEB6.js"
+    }
+  }
+}
